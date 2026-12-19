@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshat Jain | Unity Game Developer</title>
+<meta name="description" content="Akshat Jain’s Unity and C# game development portfolio. Explore Warvox, Sped Play AR, Rampagion and Connect 4, with engineering notes and gameplay videos.">
+<meta name="theme-color" content="#faf9ff">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="SpaceGrotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="gamepad" viewBox="0 0 24 24"><path d="M7 5h10c3 0 4 4 5 10s-3 5-6 1H8c-3 4-7 5-6-1S4 5 7 5Z"/><path d="M6 10.6h4m-2-2v4m7-1h.2m2.3-2h.2"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zM14 2v6h5m-10 4h6m-6 4h4"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z" fill="currentColor" /></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<a class="skip" href="#work">Skip to projects</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" width="40" height="40" alt="">Akshat Jain</a>
+<nav id="nav" aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
+<a class="btn dark" href="#contact">Get in touch <svg aria-hidden="true"><use href="#mail"/></svg></a>
+<button type="button" id="toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main>
+<section aria-labelledby="intro" class="hero">
+<div class="wrap stage">
+<div class="intro">
+<div class="eyebrow"><svg aria-hidden="true"><use href="#gamepad"/></svg> Unity Game Developer</div>
+<h1 id="intro">Akshat Jain<span>.</span></h1>
+<p>I build multiplayer worlds, motion-controlled games and mobile adventures in Unity and C#. I currently lead development of <strong>Warvox</strong> at Carina SoftLabs.</p>
+<div class="actions"><a class="btn violet" href="#work">Explore projects</a><a class="btn paper" href="Akshat-Jain-Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#doc"/></svg>View résumé</a></div>
+</div>
+<div class="scene">
+<img class="island" src="island.webp" alt="Concept illustration inspired by Rampagion, showing a green hero with a mallet facing ink creatures on a floating island." width="1402" height="1122" fetchpriority="high">
+<a class="trailer" href="https://youtu.be/oBwNKIVcuJU" target="_blank" rel="noopener" aria-label="Watch the Rampagion gameplay trailer on YouTube"><i><svg aria-hidden="true"><use href="#play"/></svg></i>Rampagion trailer</a>
+</div></div>
+</section>
+<section class="wrap work" id="work">
+<div class="section-top"><h2>Selected projects</h2>
+<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-filter="all">All projects</button><button aria-pressed="false" data-filter="studio">Studio</button><button aria-pressed="false" data-filter="android">Android</button></div></div>
+<div id="grid">
+<article data-kind="studio">
+<div class="cover"><img src="warvox.webp" alt="Concept illustration of a fantasy party overlooking a mountain citadel" width="1672" height="941"><span>Coming soon to Steam</span></div>
+<div class="caption"><h3>Warvox</h3><p>I lead gameplay development for a PC action MMORPG with open-world exploration, PvE dungeons and PvP arenas.</p>
+<div class="meta">Unity <b>·</b> Mirror Networking <b>·</b> SQLite</div></div>
+<details><summary>Project details</summary><div>
+<h4>Warvox</h4><p class="role">Project Lead &amp; Game Developer at Carina SoftLabs</p>
+<p>Warvox is a free-to-play action MMORPG for PC. Its planned Steam Early Access release starts on Trial Island, where players can explore dungeons, level up weapons independently and compete in arena duels.</p>
+<h5>My role</h5><p>I coordinate gameplay, networking and UI work across teams at Carina SoftLabs. I implemented character customization, skills, emotes and mini-games.</p>
+<h5>Keeping players in sync</h5><p>I used Mirror Networking to synchronize live gameplay across Unity clients. SQLite keeps player data available between sessions.</p>
+<h5>Rendering and social features</h5><p>I used batching and occlusion culling to reduce rendering work, integrated social sharing through backend APIs and built an in-game photo booth.</p>
+<p class="role">Steam credits Iconix Games Studio as developer and publisher.</p>
+</div></details>
+<a class="game-link" href="https://store.steampowered.com/app/4206310/Warvox/" target="_blank" rel="noopener">View on Steam</a>
+</article>
+<article data-kind="studio">
+<div class="cover"><img src="motion.webp" alt="Illustrated pose tracking with landmarks on a jumping player" width="1672" height="941"><span>Camera-based AR</span></div>
+<div class="caption"><h3>Sped Play AR</h3><p>I develop games for a collection of 18 activities that let children with special needs play by moving their bodies.</p><div class="meta">Unity 6 <b>·</b> MediaPipe <b>·</b> URP</div></div>
+<details><summary>Project details</summary><div>
+<h4>Sped Play AR</h4><p class="role">Game Developer at Carina SoftLabs</p>
+<p>Players use a webcam or phone camera to jump, kick, lean and match poses. The collection includes Pose Perfect, Bunny Blitz and Critter Crunch.</p>
+<h5>Turning motion into input</h5><p>MediaPipe tracks 33 body landmarks on the device. A One Euro filter smooths small movements while keeping fast gestures responsive. Pose Perfect compares those landmarks with recorded poses.</p>
+<h5>Hands and camera effects</h5><p>Critter Crunch uses hand tracking for a smash gesture. Image segmentation lets a player’s hands appear in front of virtual objects. The games run on Android and Windows without a headset or depth camera.</p>
+</div></details>
+</article>
+<article data-kind="android">
+<div class="cover"><img src="rampagion.webp" width="1672" height="941" loading="lazy" alt="Rampagion concept art with waves of ink creatures chasing the hero"><span>Closed testing</span></div>
+<div class="caption"><h3>Rampagion</h3><p>A 3D survival roguelite. Fight waves of ink creatures, upgrade weapons and charge the Rampage meter in 10-minute runs.</p><div class="meta">C# <b>·</b> Spatial hashing <b>·</b> GPU instancing</div></div>
+<details><summary>Project details</summary><div>
+<h4>Rampagion</h4><p class="role">Android · Google Play closed testing</p>
+<p>Enemies swarm across procedurally generated islands. As players level up, they choose upgrades, fight bosses and bring color back to the landscape.</p>
+<h5>Hundreds of enemies on mobile</h5><p>A spatial hash groups enemies by location without a separate GameObject for each one. The GPU-instanced renderer allocates no memory after startup. Combat effects and sounds use fixed pools.</p>
+<h5>What survives a run</h5><p>The run controller prevents duplicate rewards across revives, victories and endless play. Each island has a Unity leaderboard. The game also uses AdMob and Android vibration through JNI.</p>
+</div></details>
+<a class="game-link" href="https://youtu.be/oBwNKIVcuJU" target="_blank" rel="noopener">Watch trailer</a>
+</article>
+<article data-kind="android">
+<div class="cover"><img src="connect.svg" alt="Illustration of a blue game board with red and yellow discs" width="1000" height="562" loading="lazy"><span>Google Play</span></div>
+<div class="caption"><h3>Connect 4</h3><p>I published this turn-based strategy game on Google Play, where it reached 1,000+ downloads.</p><div class="meta">Android <b>·</b> Two players <b>·</b> Three AI levels</div></div>
+<details><summary>Project details</summary><div>
+<h4>Connect 4</h4><p class="role">Published on Google Play · 1,000+ downloads</p>
+<p>Players drop discs into a grid and try to line up four horizontally, vertically or diagonally while blocking the other player.</p>
+<h5>Setting up a match</h5><p>Play against a friend or choose an easy, medium or hard computer opponent. Players can set who moves first, alternate turns between rounds and switch between Classic, Cyber and Slate board themes.</p>
+</div></details>
+<a class="game-link" href="https://play.google.com/store/apps/details?id=com.epicquestnexus.Connect4" target="_blank" rel="noopener">Google Play</a>
+</article>
+</div>
+<p class="note">Project artwork is illustrative. Visit Warvox on Steam, watch the Rampagion trailer or see Connect 4 on Google Play for game footage and screenshots.</p>
+<div class="extra">
+<h3>More builds</h3>
+<div><strong>Rhythm Game</strong><span>Four-direction input and timing-based scoring.</span><a href="https://www.linkedin.com/posts/akshat-jain-07a480204_rhythmgame-activity-7282238610353905665-1zmS" target="_blank" rel="noopener">Watch demo</a></div>
+<div><strong>Car Controller 3D</strong><span>Tire friction and wheel physics for two- and four-wheel drive.</span><a href="https://www.linkedin.com/posts/akshat-jain-07a480204_things-are-updated-with-sound-activity-6971516078048841730-v3Uy" target="_blank" rel="noopener">Watch demo</a></div>
+<div><strong>The Stack</strong><span>Tile spawning and placement for a 3D stacking game.</span><small>Previously on Google Play</small></div>
+</div>
+</section>
+<section id="experience" class="tint"><div class="wrap split">
+<div><h2>Experience</h2><a class="inline" href="Akshat-Jain-Resume.pdf" download><svg aria-hidden="true"><use href="#doc"/></svg>Download résumé</a></div>
+<div class="history">
+<div><time>Jun 2025 – Present</time><h3>Carina SoftLabs</h3><strong>Warvox Project Lead &amp; Game Developer</strong><p>I lead Warvox development and work on Sped Play AR. My work spans multiplayer synchronization, live debugging, character systems and motion-based gameplay.</p></div>
+<div><time>Jun 2024 – May 2025</time><h3>Flywish Tech</h3><strong>Game Developer</strong><p>I built multiplayer 8-ball pool systems, a hotel prototype with room cleaning and saved progress, and an endless runner. I also worked on camera controls, UI and vehicle drifting.</p></div>
+<div><time>May 2022 – Jul 2022</time><h3>ShortGun LLP</h3><strong>Game Developer Intern</strong><p>I used Photon Networking for a 3D mobile racing game and prototyped a fruit-slicing game.</p></div>
+<div><time>Jan 2022 – Mar 2022</time><h3>MMR Solutions</h3><strong>Game Developer Intern</strong><p>I built car and hoverboard controllers, player spawning and shortest-path navigation for vehicles.</p></div>
+</div></div></section>
+<section class="wrap split" id="skills">
+<div><h2>Skills &amp; tools</h2></div>
+<div class="stack">
+<div><h3>Game development</h3><p>Unity 6, C#, C++, Unity Input System, physics, animation, AI and pathfinding</p></div>
+<div><h3>Networking &amp; data</h3><p>Mirror, Photon, Unity Leaderboards, SQLite, JSON and API integration</p></div>
+<div><h3>Graphics &amp; tracking</h3><p>URP, GPU instancing, object pooling, spatial hashing, occlusion culling and MediaPipe</p></div>
+<div><h3>Platforms &amp; delivery</h3><p>Android, Windows, Git, Perforce, Google Play and AdMob</p></div>
+<div><h3>Education</h3><p>B.Tech in Industrial and Production Engineering, School of Engineering and Technology, Bilaspur (2020–2024)</p></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap"><div class="footer-intro"><h2>Get in touch</h2><p>Have a Unity role or a game in mind? I’d love to hear about it.</p></div>
+<div class="actions"><a class="btn paper" href="mailto:akshatja8n@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>akshatja8n@gmail.com</a><a class="btn outline" href="https://www.linkedin.com/in/akshat-jain-07a480204/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="bottom"><span>© Akshat Jain</span><a href="#top">Back to top</a></div></div></footer>
+<dialog aria-labelledby="dialog-title"><button id="dismiss" aria-label="Close project details"><svg aria-hidden="true"><use href="#close"/></svg></button><div id="story"></div></dialog>
+</body></html>
