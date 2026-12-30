@@ -144,6 +144,6 @@ nav.show{display:flex}nav a{padding:.7rem;display:block;width:100%;text-align:ce
 .island{animation:none;border-radius:20px;border:6px solid #fff;box-shadow:0 15px 36px #37245b25;transform:rotate(2deg)}
 .trailer{bottom:-22px;right:5%}
 .cover span{top:auto;bottom:12px;left:12px;font-size:.81rem;padding:.3rem .6rem}
-.cover:has(img[src="motion.webp"]) span,.cover:has(img[src="rampagion.webp"]) span,.cover:has(img[src="connect.webp"]) span{display:none}
+.cover:has(img[src="motion.webp"]) span,.cover:has(img[src="rampagion.webp"]) span,.cover:has(img[src="quadisc.webp"]) span{display:none}
 #story img{height:auto;aspect-ratio:16/9;object-fit:contain;background:#121328}
 @media(max-width:780px){.stage{padding-block:3rem 4rem}.scene{padding:0;width:min(100%,550px)}.island{border-width:4px}}
